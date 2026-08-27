@@ -1,0 +1,103 @@
+{
+  "@@locale": "es",
+  "appName": "Pandly",
+  "@appName": {
+    "description": "Official product name."
+  },
+  "appTagline": "Experiencia Social y Roleplay",
+  "@appTagline": {
+    "description": "Tagline en pantallas de inicio."
+  },
+  "navHome": "Inicio",
+  "@navHome": {
+    "description": "Etiqueta para pestaña Inicio."
+  },
+  "navExplore": "Explorar",
+  "@navExplore": {
+    "description": "Etiqueta para pestaña Explorar."
+  },
+  "navCreate": "Crear",
+  "@navCreate": {
+    "description": "Etiqueta para pestaña Crear."
+  },
+  "navChat": "Chat",
+  "@navChat": {
+    "description": "Etiqueta para pestaña Chat."
+  },
+  "navProfile": "Perfil",
+  "@navProfile": {
+    "description": "Etiqueta para pestaña Perfil."
+  },
+  "composerPlaceholder": "Escribe tu roleplay o mensaje…",
+  "@composerPlaceholder": {
+    "description": "Placeholder en el compositor del dock."
+  },
+  "sendAction": "Enviar",
+  "@sendAction": {
+    "description": "Acción de enviar mensaje."
+  },
+  "utilityDeckTitle": "Panel de Utilidades",
+  "@utilityDeckTitle": {
+    "description": "Título para utilidades expandidas."
+  },
+  "toolDice": "Tirar Dado",
+  "@toolDice": {
+    "description": "Herramienta de dados."
+  },
+  "toolVoice": "Nota de Voz",
+  "@toolVoice": {
+    "description": "Herramienta de voz."
+  },
+  "toolMusic": "Ambiente Sonoro",
+  "@toolMusic": {
+    "description": "Herramienta de audio ambiental."
+  },
+  "toolSticker": "Reacción Panda Rojo",
+  "@toolSticker": {
+    "description": "Herramienta de reacciones de panda."
+  },
+  "welcomeGreeting": "Hola de nuevo, {username}",
+  "@welcomeGreeting": {
+    "description": "Saludo en inicio.",
+    "placeholders": {
+      "username": {
+        "type": "String",
+        "example": "Aria"
+      }
+    }
+  },
+  "activeSessions": "{count, plural, =0{Sin sesiones activas} =1{1 sesión de roleplay activa} other{{count} sesiones de roleplay activas}}",
+  "@activeSessions": {
+    "description": "Cantidad de sesiones activas.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "worldHeading": "Explorar Mundos",
+  "@worldHeading": {
+    "description": "Encabezado de sección de mundos."
+  },
+  "switchLanguage": "Idioma",
+  "@switchLanguage": {
+    "description": "Etiqueta para cambiar idioma."
+  },
+  "homeSearchHint": "Busca mundos, personas o historias",
+  "@homeSearchHint": {
+    "description": "Texto del buscador de la Home Screen."
+  },
+  "homeOnlineStatus": "En línea",
+  "@homeOnlineStatus": {
+    "description": "Estado de usuario en línea."
+  },
+  "popularPostsHeading": "Posts populares",
+  "@popularPostsHeading": {
+    "description": "Título de sección de posts populares."
+  },
+  "popularCirclesHeading": "Círculos populares",
+  "@popularCirclesHeading": {
+    "description": "Título de sección de círculos populares."
+  }
+}

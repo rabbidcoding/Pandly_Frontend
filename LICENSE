@@ -1,0 +1,575 @@
+# Pandly Non-Commercial Source License 1.0
+
+**SPDX-License-Identifier:** `LicenseRef-Pandly-NonCommercial-1.0`
+
+**Copyright © 2026 Pandly, Inc. All rights reserved.**
+
+---
+
+## 1. Purpose
+
+Pandly, Inc. makes the source code of Pandly publicly available to encourage learning, experimentation, research, education, personal development, and non-commercial collaboration.
+
+This License grants limited rights to use, inspect, copy, modify, and redistribute the Software solely for permitted Non-Commercial Purposes.
+
+**No commercial rights are granted under this License.**
+
+All rights to commercially exploit Pandly that are not expressly granted remain reserved to **Pandly, Inc.**
+
+---
+
+## 2. Definitions
+
+For purposes of this License:
+
+### 2.1. “Licensor”
+
+“Licensor” means **Pandly, Inc.**, with respect to portions of the Software for which Pandly, Inc. owns or controls the applicable copyright or other intellectual property rights.
+
+### 2.2. “Software”
+
+“Software” means the source code, object code, documentation, configuration files, first-party resources, first-party assets, and other materials distributed with this License for which the Licensor owns or controls the relevant rights.
+
+Software does not include Third-Party Materials governed by separate license terms.
+
+### 2.3. “You”
+
+“You” means the individual or legal entity exercising permissions granted by this License.
+
+### 2.4. “Derivative Work”
+
+“Derivative Work” means any modification, adaptation, translation, extension, port, fork, transformation, arrangement, or other work based upon or incorporating a substantial portion of the Software where permission from the applicable copyright holder would otherwise be required.
+
+### 2.5. “Non-Commercial Purpose”
+
+A “Non-Commercial Purpose” means use whose primary purpose is not directed toward commercial advantage, monetary compensation, business operations, revenue generation, or economic benefit for a commercial entity.
+
+Subject to the other terms of this License, examples may include:
+
+* personal use;
+* personal experimentation;
+* hobby projects;
+* learning;
+* classroom education;
+* academic study;
+* non-commercial academic research;
+* testing;
+* evaluation;
+* accessibility research;
+* security research conducted for non-commercial purposes;
+* creation of non-commercial forks;
+* contributions to Pandly;
+* use by qualifying charitable or nonprofit activities where the Software is not being commercially exploited.
+
+The classification of an activity depends on its actual purpose and context, not merely on whether the Software itself is distributed without charge.
+
+### 2.6. “Commercial Use”
+
+“Commercial Use” means any use of the Software, directly or indirectly, for commercial advantage, business advantage, monetary compensation, revenue generation, or the operations of a commercial product, service, organization, or undertaking.
+
+Commercial Use includes, without limitation:
+
+1. selling the Software or a Derivative Work;
+2. licensing the Software or a Derivative Work for payment or commercial consideration;
+3. renting, leasing, sublicensing, or commercially redistributing the Software;
+4. offering the Software or a Derivative Work as part of a paid application;
+5. offering the Software or a Derivative Work through a subscription;
+6. providing the Software as Software-as-a-Service (“SaaS”);
+7. providing a hosted or managed service based substantially on the Software;
+8. incorporating the Software into a commercial product or service;
+9. incorporating portions of the Software into proprietary software intended for commercial use;
+10. using the Software as part of paid consulting, development, implementation, integration, or professional services;
+11. monetizing the Software through advertisements;
+12. monetizing the Software through sponsorships;
+13. monetizing the Software through affiliate revenue;
+14. monetizing the Software through paid access, premium functionality, subscriptions, memberships, or in-app purchases;
+15. commercially distributing modified or unmodified builds;
+16. operating a commercial social network, platform, application, or service substantially based upon the Software;
+17. using the Software to provide a product or service to customers as part of a commercial undertaking;
+18. using the Software internally where such use materially supports the operations, delivery, development, or commercialization of a commercial product or service;
+19. using the Software on behalf of another party for commercial consideration;
+20. using the Software to create or operate a commercially monetized fork, clone, derivative platform, or substantially equivalent commercial service.
+
+Charging only the objectively necessary cost of physical media or transmission, without profit, does not by itself constitute Commercial Use.
+
+---
+
+# 3. Non-Commercial Copyright License
+
+Subject to full compliance with this License, Pandly, Inc. grants You a limited, worldwide, non-exclusive, royalty-free, non-transferable except as expressly permitted herein copyright license to:
+
+* access the Software;
+* inspect the Software;
+* run the Software;
+* reproduce the Software;
+* study the Software;
+* modify the Software;
+* create Derivative Works;
+* test the Software;
+* evaluate the Software; and
+* distribute the Software and permitted Derivative Works,
+
+**solely for Non-Commercial Purposes.**
+
+No permission granted by this section extends to Commercial Use.
+
+---
+
+# 4. Commercial Rights Reserved
+
+Commercial rights are expressly excluded from the license granted above.
+
+Except pursuant to a separate written agreement executed by an authorized representative of Pandly, Inc., You may not commercially exploit the Software or any Derivative Work based substantially upon the Software.
+
+For avoidance of doubt:
+
+> **This License does not grant You the right to commercialize Pandly.**
+
+Pandly, Inc. retains all commercial exploitation and commercial licensing rights it owns or controls in the Software.
+
+Nothing in this License restricts Pandly, Inc. from:
+
+* selling Pandly;
+* licensing Pandly;
+* monetizing Pandly;
+* operating Pandly commercially;
+* offering Pandly as a service;
+* distributing proprietary versions of Pandly;
+* providing commercial licenses;
+* changing the license of future versions;
+* dual-licensing the Software;
+* relicensing portions for which it possesses sufficient rights; or
+* entering into separate commercial agreements.
+
+Any commercial rights granted to a third party must arise from a **separate written agreement with Pandly, Inc.**
+
+No commercial permission exists by implication.
+
+---
+
+# 5. No Commercial Forks
+
+You may create and maintain forks of the Software for permitted Non-Commercial Purposes.
+
+You may not:
+
+* sell a fork;
+* monetize a fork;
+* provide paid access to a fork;
+* operate a fork as a commercial service;
+* monetize a fork through advertising;
+* monetize a fork through sponsorship;
+* monetize a fork through subscriptions;
+* monetize a fork through donations that are effectively payment for access, functionality, services, or commercial benefits;
+* incorporate a fork into a commercial product;
+* provide a fork to customers as part of a commercial offering; or
+* license a fork commercially.
+
+Changing the name, logo, interface, package identifier, source structure, architecture, implementation language, or other characteristics does not remove these restrictions where the resulting work remains a Derivative Work of the Software.
+
+---
+
+# 6. Distribution
+
+You may redistribute the Software or a permitted Derivative Work only for Non-Commercial Purposes and only if all of the following conditions are satisfied:
+
+1. this License is included with the distributed Software;
+2. all applicable copyright notices are preserved;
+3. attribution notices are preserved;
+4. Third-Party Materials retain their applicable notices and licenses;
+5. modified files are clearly identified as modified;
+6. You do not represent a modified version as an official release of Pandly;
+7. You do not imply endorsement by Pandly, Inc.;
+8. You do not impose terms that purport to grant Commercial Use rights to the Software;
+9. recipients are informed that the Software remains subject to this License;
+10. distribution itself is not performed for Commercial Use.
+
+Recipients receive rights to the Software only according to this License and applicable third-party licenses.
+
+You may not sublicense Pandly under terms that circumvent, weaken, remove, or replace the non-commercial restriction applicable to Pandly-owned portions.
+
+---
+
+# 7. Source Availability of Distributed Derivative Works
+
+If You publicly distribute a Derivative Work of Pandly under the permissions of this License, You must make the corresponding source code of the Pandly-derived portions reasonably available to recipients under this License.
+
+The corresponding source must include the preferred form for making modifications to those portions.
+
+This requirement applies only to material that is derived from or incorporates Software covered by this License.
+
+It does not automatically change the license of independent works merely because they communicate with Pandly through an ordinary, documented interface.
+
+---
+
+# 8. Attribution
+
+Redistributions must preserve the following notice where reasonably practical:
+
+> **Pandly — Copyright © 2026 Pandly, Inc.**
+
+You may additionally identify Your own modifications and ownership interests.
+
+Attribution does not grant permission to use Pandly trademarks, logos, branding, trade dress, or other brand identifiers.
+
+---
+
+# 9. Trademarks and Brand Assets
+
+This License grants **no trademark license**.
+
+Without separate written permission from Pandly, Inc., You may not use:
+
+* the name **Pandly**;
+* Pandly logos;
+* Pandly's red panda branding;
+* official application icons;
+* brand-specific illustrations;
+* slogans;
+* trade dress;
+* confusingly similar names or marks; or
+* other identifiers owned by Pandly, Inc.
+
+except as reasonably necessary for truthful nominative reference, where permitted by applicable law.
+
+A permitted fork must not represent itself as:
+
+* an official Pandly product;
+* endorsed by Pandly, Inc.;
+* maintained by Pandly, Inc.; or
+* affiliated with Pandly, Inc.
+
+unless such relationship actually exists.
+
+---
+
+# 10. Third-Party Materials
+
+Pandly may contain or depend upon software, fonts, libraries, frameworks, animations, images, media, packages, or other materials created by third parties.
+
+Those materials remain governed by their respective licenses and copyright terms.
+
+This License applies only to intellectual property that Pandly, Inc. has authority to license under these terms.
+
+Nothing in this License:
+
+* changes a third-party license;
+* reduces rights independently granted by a third party;
+* converts third-party Open Source software into proprietary software;
+* gives Pandly, Inc. ownership over third-party components; or
+* restricts rights that You independently possess under a third-party license.
+
+Where appropriate, third-party notices should be maintained in files such as:
+
+`THIRD_PARTY_NOTICES.md`
+
+or their repository equivalent.
+
+---
+
+# 11. Independent Works
+
+This License does not claim ownership of software that You create independently without copying protected expression from Pandly.
+
+Ideas, general concepts, programming techniques, algorithms not protected by applicable copyright law, programming languages, public APIs where applicable, and independently created implementations remain subject to applicable law and any independent intellectual-property rights.
+
+However, merely rewriting, translating, reorganizing, porting, or mechanically transforming protected Pandly code does not necessarily make the result independent.
+
+---
+
+# 12. Contributions
+
+Unless a separate contributor agreement applies, any person submitting a Contribution with the intention that it be incorporated into Pandly represents that:
+
+1. they have sufficient legal rights to submit the Contribution;
+2. the Contribution does not knowingly violate third-party intellectual-property rights;
+3. they understand that Pandly may be commercially distributed by Pandly, Inc.; and
+4. they grant Pandly, Inc. the rights described below.
+
+For every accepted Contribution, the contributor grants Pandly, Inc. a perpetual, worldwide, non-exclusive, irrevocable, royalty-free, fully paid, transferable, and sublicensable license to:
+
+* use;
+* reproduce;
+* modify;
+* prepare derivative works;
+* distribute;
+* publicly perform;
+* publicly display;
+* make available;
+* host;
+* operate;
+* sell;
+* license;
+* sublicense;
+* commercialize; and
+* otherwise exploit
+
+the Contribution as part of Pandly or related products and services.
+
+To the extent a Contribution necessarily infringes patent claims owned or controlled by the contributor, the contributor also grants Pandly, Inc. a perpetual, worldwide, royalty-free patent license sufficient to exercise the rights granted above.
+
+This section does not transfer ownership of a contributor's copyright unless a separate written agreement expressly provides for assignment.
+
+Pandly, Inc. may require execution of a separate Contributor License Agreement (“CLA”) before accepting a Contribution.
+
+---
+
+# 13. Limited Patent License for Non-Commercial Use
+
+To the extent Pandly, Inc. controls patent claims that would necessarily be infringed solely by exercising the permissions expressly granted under this License, Pandly, Inc. grants You a limited, worldwide, royalty-free, non-exclusive patent license solely for permitted Non-Commercial Purposes.
+
+This patent license does not authorize Commercial Use.
+
+No patent rights are granted for:
+
+* commercial products;
+* commercial services;
+* independent implementations;
+* uses outside the scope of this License; or
+* patent claims not necessarily infringed by the Software itself.
+
+If You initiate patent litigation alleging that the Software or a Contribution incorporated into the Software infringes a patent, any patent licenses granted to You under this License terminate to the maximum extent permitted by applicable law.
+
+---
+
+# 14. No Implied Rights
+
+No rights are granted except those expressly stated in this License.
+
+Without limitation, this License does not grant by implication, estoppel, or otherwise:
+
+* commercial rights;
+* trademark rights;
+* rights to proprietary services;
+* access to private infrastructure;
+* API access;
+* hosting rights;
+* rights to private repositories;
+* rights to unpublished code;
+* rights to private datasets;
+* rights to secrets or credentials;
+* rights to commercial licenses; or
+* ownership of Pandly intellectual property.
+
+All rights not expressly granted are reserved.
+
+---
+
+# 15. No Circumvention
+
+You may not structure an arrangement primarily for the purpose of avoiding the Commercial Use restrictions of this License.
+
+Examples include:
+
+* having a nominally non-commercial party operate Pandly primarily for the benefit of a commercial entity;
+* routing commercial exploitation through an affiliate;
+* separating payment from Software access artificially;
+* receiving compensation through another agreement for what is effectively commercial use of Pandly;
+* using a non-commercial fork as a material component of a commercial service while claiming the fork itself is free.
+
+The substance of the activity, rather than its label, determines whether the activity constitutes Commercial Use.
+
+---
+
+# 16. Ownership
+
+Pandly, Inc. and applicable contributors retain ownership of their respective intellectual-property rights.
+
+Possession of a copy of the Software does not transfer ownership of copyright, trademarks, patents, or other intellectual property.
+
+Except for the limited permissions expressly granted by this License, all applicable rights remain reserved.
+
+---
+
+# 17. Compliance With Law
+
+You are responsible for ensuring that Your use, modification, and distribution of the Software complies with applicable law.
+
+This License does not authorize conduct that would otherwise be unlawful.
+
+---
+
+# 18. Term and Termination
+
+This License remains effective while You comply with its terms.
+
+Your rights under this License terminate automatically if You materially violate this License, including by engaging in unauthorized Commercial Use.
+
+Upon termination, You must cease exercising rights granted by this License, including unauthorized use, modification, and distribution.
+
+Termination does not require Pandly, Inc. to waive or surrender any remedies available under applicable law.
+
+Pandly, Inc. may provide written reinstatement at its discretion.
+
+Termination of Your rights does not automatically terminate the rights of compliant recipients who previously received copies from You in accordance with this License.
+
+Sections that by their nature should survive termination, including provisions concerning ownership, trademarks, disclaimers, limitations of liability, and enforcement, survive termination.
+
+---
+
+# 19. Enforcement
+
+Failure by Pandly, Inc. to enforce a provision of this License in one instance does not constitute a permanent waiver of that provision or of the right to enforce it later.
+
+A waiver is effective only when expressly made by an authorized representative of Pandly, Inc.
+
+No contributor, distributor, repository host, or other third party may waive restrictions belonging to Pandly, Inc. unless legally authorized to do so.
+
+---
+
+# 20. Severability
+
+If a provision of this License is determined by a court or other competent authority to be unenforceable, invalid, or unlawful, that provision will be interpreted or limited to the minimum extent necessary to make it enforceable where permitted by law.
+
+The remaining provisions will continue in effect to the maximum extent permitted by applicable law.
+
+---
+
+# 21. No Warranty
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED **“AS IS”** AND **“AS AVAILABLE,” WITHOUT WARRANTY OF ANY KIND**, EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE.
+
+PANDLY, INC., CONTRIBUTORS, AND COPYRIGHT HOLDERS DISCLAIM ALL WARRANTIES, INCLUDING, WITHOUT LIMITATION, WARRANTIES OF:
+
+* MERCHANTABILITY;
+* FITNESS FOR A PARTICULAR PURPOSE;
+* TITLE;
+* NON-INFRINGEMENT;
+* ACCURACY;
+* RELIABILITY;
+* AVAILABILITY;
+* SECURITY; AND
+* ERROR-FREE OPERATION.
+
+YOU ASSUME ALL RISK ARISING FROM USE OF THE SOFTWARE.
+
+---
+
+# 22. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, PANDLY, INC., ITS DIRECTORS, OFFICERS, EMPLOYEES, CONTRIBUTORS, AFFILIATES, AND COPYRIGHT HOLDERS WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF:
+
+* PROFITS;
+* REVENUE;
+* BUSINESS;
+* GOODWILL;
+* DATA;
+* USE;
+* OPPORTUNITY; OR
+* BUSINESS INTERRUPTION
+
+ARISING FROM OR RELATED TO THE SOFTWARE OR THIS LICENSE, REGARDLESS OF THE THEORY OF LIABILITY AND EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+NOTHING IN THIS SECTION EXCLUDES LIABILITY THAT CANNOT LEGALLY BE EXCLUDED UNDER APPLICABLE LAW.
+
+---
+
+# 23. No Support Obligation
+
+This License does not require Pandly, Inc. to provide:
+
+* technical support;
+* maintenance;
+* updates;
+* bug fixes;
+* security fixes;
+* compatibility;
+* documentation;
+* hosting;
+* infrastructure; or
+* continued availability of the Software.
+
+Any such services may be provided separately at Pandly, Inc.'s discretion.
+
+---
+
+# 24. Future Versions
+
+Pandly, Inc. may publish future versions of the Pandly Non-Commercial Source License.
+
+A copy of the Software remains governed by the version of the License under which that copy was released unless Pandly, Inc. expressly grants permission to use another version.
+
+Publication of a future license does not automatically alter rights previously granted for an earlier release.
+
+---
+
+# 25. Separate Commercial Agreements
+
+A separate written commercial agreement executed by an authorized representative of Pandly, Inc. may grant rights that are not available under this License.
+
+Any such agreement governs only according to its own terms and scope.
+
+Unless expressly stated in that agreement, a commercial agreement does not change the licensing status of copies distributed publicly under this License.
+
+---
+
+# 26. Entire License
+
+This document constitutes the license governing Pandly-owned portions of the Software distributed under it.
+
+Repository documentation, README files, marketing materials, issue comments, pull requests, discussions, social-media posts, or informal statements do not modify this License unless they form part of a separate legally binding written agreement executed by an authorized representative of Pandly, Inc.
+
+---
+
+# 27. Summary — Not a Substitute for the License
+
+The following summary is provided only for convenience.
+
+| Activity                                  | Permission under this License           |
+| ----------------------------------------- | --------------------------------------- |
+| View the source                           | ✅ Permitted                             |
+| Study the source                          | ✅ Permitted                             |
+| Personal use                              | ✅ Permitted                             |
+| Educational use                           | ✅ Permitted                             |
+| Non-commercial research                   | ✅ Permitted                             |
+| Personal modifications                    | ✅ Permitted                             |
+| Non-commercial forks                      | ✅ Permitted                             |
+| Non-commercial redistribution             | ✅ Permitted, subject to this License    |
+| Commercial internal use                   | ❌ Not granted                           |
+| Paid application                          | ❌ Not granted                           |
+| SaaS / hosted commercial service          | ❌ Not granted                           |
+| Advertising-supported fork                | ❌ Not granted                           |
+| Selling Pandly                            | ❌ Not granted                           |
+| Selling a Pandly derivative               | ❌ Not granted                           |
+| Proprietary commercial integration        | ❌ Not granted                           |
+| Commercial redistribution                 | ❌ Not granted                           |
+| Commercial sublicensing                   | ❌ Not granted                           |
+| Commercial exploitation by Pandly, Inc.   | ✅ Reserved to Pandly, Inc.              |
+| Commercial use authorized by Pandly, Inc. | Only under a separate written agreement |
+
+If this summary conflicts with any operative provision above, the operative provision controls.
+
+---
+
+# 28. Licensing Classification
+
+Pandly is **source-available**, not Open Source as that term is defined by the Open Source Initiative.
+
+This License intentionally restricts Commercial Use.
+
+---
+
+# 29. Required Notice
+
+Copies or substantial portions of Pandly distributed under this License must preserve substantially the following notice:
+
+> **Pandly**
+> Copyright © 2026 Pandly, Inc.
+> Licensed for permitted non-commercial use under the Pandly Non-Commercial Source License 1.0.
+> Commercial rights reserved by Pandly, Inc.
+
+---
+
+# 30. Commercial Rights
+
+**No commercial rights are granted under this License.**
+
+Commercial exploitation of intellectual property owned or controlled by Pandly, Inc. requires authorization from Pandly, Inc.
+
+---
+
+**Pandly Non-Commercial Source License 1.0**
+
+**Copyright © 2026 Pandly, Inc.**
+
+**All rights reserved except those expressly granted above.**

@@ -1,0 +1,21 @@
+{
+  "@@locale": "pt",
+  "appName": "Pandly",
+  "appTagline": "Experiência Social e Roleplay",
+  "navHome": "Início",
+  "navExplore": "Explorar",
+  "navCreate": "Criar",
+  "navChat": "Chat",
+  "navProfile": "Perfil",
+  "composerPlaceholder": "Escreva seu roleplay ou mensagem…",
+  "sendAction": "Enviar",
+  "utilityDeckTitle": "Painel de Utilidades",
+  "toolDice": "Rolar Dado",
+  "toolVoice": "Nota de Voz",
+  "toolMusic": "Ambiente Sonoro",
+  "toolSticker": "Reação Panda Vermelho",
+  "welcomeGreeting": "Boas-vindas, {username}",
+  "activeSessions": "{count, plural, =0{Nenhuma sessão ativa} =1{1 sessão de roleplay ativa} other{{count} sessões de roleplay ativas}}",
+  "worldHeading": "Explorar Mundos",
+  "switchLanguage": "Idioma"
+}

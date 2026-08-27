@@ -1,0 +1,40 @@
+# Keep GitHub's language breakdown focused on first-party source code.
+
+# Documentation is useful, but should not dominate the language bar.
+*.md linguist-documentation
+*.markdown linguist-documentation
+LICENSE linguist-documentation
+
+# Bundled media, design exports, and Lottie/Rive payloads are not source code.
+assets/** linguist-vendored
+Pandly_Reactive_Face_Blank_Eyes_Rive_Kit_v1.1.0/** linguist-vendored
+*.png linguist-detectable=false
+*.jpg linguist-detectable=false
+*.jpeg linguist-detectable=false
+*.gif linguist-detectable=false
+*.webp linguist-detectable=false
+*.riv linguist-detectable=false
+*.mp3 linguist-detectable=false
+*.ttf linguist-detectable=false
+*.otf linguist-detectable=false
+
+# The checked-in local path dependency is third-party implementation code.
+liquid_glass_easy-main/** linguist-vendored
+
+# Generated test artifacts are evidence, not application source.
+test/regression/failures/** linguist-generated
+test/regression/goldens/** linguist-generated
+
+# Make the remaining source families explicit to GitHub Linguist.
+*.dart linguist-language=Dart
+*.kt linguist-language=Kotlin
+*.kts linguist-language=Kotlin
+*.swift linguist-language=Swift
+*.m linguist-language=Objective-C
+*.mm linguist-language=Objective-C++
+*.frag linguist-language=GLSL
+*.glsl linguist-language=GLSL
+*.cc linguist-language=C++
+*.cpp linguist-language=C++
+*.h linguist-language=C++
+*.cmake linguist-language=CMake

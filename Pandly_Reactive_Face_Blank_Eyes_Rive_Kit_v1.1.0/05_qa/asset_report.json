@@ -1,0 +1,245 @@
+{
+  "schema": "pandly.asset-validation.v1",
+  "package_version": "1.1.0",
+  "generated_on": "2026-07-23",
+  "result": "pass",
+  "checks": {
+    "master_exists": true,
+    "exact_layer_set": true,
+    "forbidden_layer_names_absent": true,
+    "manifest_version_is_1_1_0": true,
+    "manifest_has_exactly_9_layers": true,
+    "manifest_layer_ids_unique": true,
+    "manifest_z_values_unique": true,
+    "manifest_layer_files_exist": true,
+    "manifest_has_no_forbidden_rig_layer": true,
+    "manifest_pointer_response_is_whole_face": true,
+    "manifest_independent_gaze_disabled": true,
+    "master_1254_square": true,
+    "master_transparent_corners": true,
+    "master_has_visible_pixels": true,
+    "master_no_dominant_green": true,
+    "reconstructed_preview_exists": true,
+    "reconstructed_preview_1254_square": true,
+    "reconstructed_preview_ocular_insets_blank": true,
+    "all_layers_1254_square": true,
+    "all_layers_transparent_corners": true,
+    "all_layers_have_visible_pixels": true,
+    "all_layers_no_dominant_green": true,
+    "both_reference_sheets_exist": true,
+    "reference_sheets_contain_zero_near_black_pixels": true,
+    "ocular_inset_1_has_zero_dark_pixels": true,
+    "ocular_inset_2_has_zero_dark_pixels": true
+  },
+  "ocular_inset_scan": {
+    "inset_1_sampled_pixels": 10016,
+    "inset_1_forbidden_dark_pixels": 0,
+    "inset_2_sampled_pixels": 10180,
+    "inset_2_forbidden_dark_pixels": 0
+  },
+  "reconstructed_preview_ocular_inset_scan": {
+    "inset_1_sampled_pixels": 10016,
+    "inset_1_forbidden_dark_pixels": 0,
+    "inset_2_sampled_pixels": 10180,
+    "inset_2_forbidden_dark_pixels": 0
+  },
+  "master": {
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "visible_pixels": 882856,
+    "opaque_pixels": 880960,
+    "partially_transparent_pixels": 1896,
+    "dominant_green_visible_pixels": 0,
+    "near_black_visible_pixels": 124,
+    "transparent_corners": true,
+    "sha256": "e62371288ffc79f769a19cbddf3bc35f1d35e7b3fdb6e0ee8a0300d10148471f"
+  },
+  "reconstructed_preview": {
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "visible_pixels": 865919,
+    "opaque_pixels": 849543,
+    "partially_transparent_pixels": 16376,
+    "dominant_green_visible_pixels": 0,
+    "near_black_visible_pixels": 58,
+    "transparent_corners": true,
+    "sha256": "f77db18ff8955f01f5a6a45104b78826b2a25931f4edfdbf327697d11e0f8635"
+  },
+  "layers": {
+    "01_head_underlay.png": {
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "visible_pixels": 786977,
+      "opaque_pixels": 772807,
+      "partially_transparent_pixels": 14170,
+      "dominant_green_visible_pixels": 0,
+      "near_black_visible_pixels": 58,
+      "transparent_corners": true,
+      "sha256": "a0661c4ea8ebe681275d6eb83533c4179a53c4e959103ab1814b8f7db0589f92"
+    },
+    "02_ear_left.png": {
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "visible_pixels": 78421,
+      "opaque_pixels": 73640,
+      "partially_transparent_pixels": 4781,
+      "dominant_green_visible_pixels": 0,
+      "near_black_visible_pixels": 0,
+      "transparent_corners": true,
+      "sha256": "aad6866447a5f5dfbe516ba702e7422ab9092739afdbf48565de31af7d0f2d82"
+    },
+    "03_ear_right.png": {
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "visible_pixels": 126560,
+      "opaque_pixels": 120735,
+      "partially_transparent_pixels": 5825,
+      "dominant_green_visible_pixels": 0,
+      "near_black_visible_pixels": 0,
+      "transparent_corners": true,
+      "sha256": "a625c4dc60ea71e40012366d38a7ba1efd3ed855884308824837d93bb331c41e"
+    },
+    "04_ocular_inset_left_blank.png": {
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "visible_pixels": 75290,
+      "opaque_pixels": 70828,
+      "partially_transparent_pixels": 4462,
+      "dominant_green_visible_pixels": 0,
+      "near_black_visible_pixels": 0,
+      "transparent_corners": true,
+      "sha256": "2b8ed05910ea367cefaefe855c83bd5526bf4d3db9173b983a79026f392f0ca9"
+    },
+    "05_ocular_inset_right_blank.png": {
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "visible_pixels": 143556,
+      "opaque_pixels": 137268,
+      "partially_transparent_pixels": 6288,
+      "dominant_green_visible_pixels": 0,
+      "near_black_visible_pixels": 0,
+      "transparent_corners": true,
+      "sha256": "03c15986ca53ada72035bc9ae0e845357e2a4a4c048a138a8e9f52770ac2e666"
+    },
+    "06_muzzle.png": {
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "visible_pixels": 606370,
+      "opaque_pixels": 593400,
+      "partially_transparent_pixels": 12970,
+      "dominant_green_visible_pixels": 0,
+      "near_black_visible_pixels": 0,
+      "transparent_corners": true,
+      "sha256": "468b7a7695af861de4568c895fffe490d441ef4c30150b6706c2d094f4749621"
+    },
+    "07_nose.png": {
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "visible_pixels": 80603,
+      "opaque_pixels": 75752,
+      "partially_transparent_pixels": 4851,
+      "dominant_green_visible_pixels": 0,
+      "near_black_visible_pixels": 10,
+      "transparent_corners": true,
+      "sha256": "4db3325a445678f8e88ac5043916b86eb0a8f970e66f1f9deed906ca7368d825"
+    },
+    "08_mouth_neutral.png": {
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "visible_pixels": 27730,
+      "opaque_pixels": 22293,
+      "partially_transparent_pixels": 5437,
+      "dominant_green_visible_pixels": 0,
+      "near_black_visible_pixels": 15,
+      "transparent_corners": true,
+      "sha256": "593a824945404324b028f9e2e3c3eb81f28d751b1ae03d779cefa568995d4b09"
+    },
+    "09_mouth_surprised.png": {
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "visible_pixels": 13973,
+      "opaque_pixels": 10246,
+      "partially_transparent_pixels": 3727,
+      "dominant_green_visible_pixels": 0,
+      "near_black_visible_pixels": 23,
+      "transparent_corners": true,
+      "sha256": "4961c360c8a524c440fefb64f945f10338927ace3d739399daa6b71d2082b708"
+    }
+  },
+  "references": {
+    "pandly_expression_touch_targets_blank_eyes_v1.1.0.png": {
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "visible_pixels": 1572864,
+      "opaque_pixels": 1572864,
+      "partially_transparent_pixels": 0,
+      "dominant_green_visible_pixels": 0,
+      "near_black_visible_pixels": 0,
+      "transparent_corners": false,
+      "sha256": "fa8b50d75583a62302a05971de615baff3cb19476112df3504c6bc967c6c57c8"
+    },
+    "pandly_depth_parallax_guide_blank_eyes_v1.1.0.png": {
+      "size": [
+        2048,
+        768
+      ],
+      "mode": "RGBA",
+      "visible_pixels": 1572864,
+      "opaque_pixels": 1572864,
+      "partially_transparent_pixels": 0,
+      "dominant_green_visible_pixels": 0,
+      "near_black_visible_pixels": 0,
+      "transparent_corners": false,
+      "sha256": "75738fbc5dbdf38af86414ec0329ad0dbe84f4c83df761a2703e9c0b03eceaf3"
+    }
+  },
+  "notes": [
+    "Dark-pixel scans sample the protected interior of both oval cavities.",
+    "This validates source assets only; the exported .riv still requires state-by-state visual QA."
+  ],
+  "diagnostics": {
+    "errors": [],
+    "warnings": [],
+    "infos": [
+      "Nine RGBA authoring layers validated.",
+      "Both ocular cavities contain zero forbidden dark pixels.",
+      "Reference sheets contain zero near-black pixels."
+    ]
+  }
+}

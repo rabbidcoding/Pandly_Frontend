@@ -1,0 +1,188 @@
+{
+  "schema": "pandly.rive.authoring-kit.v1",
+  "package": {
+    "name": "Pandly Reactive Face — Blank Ocular Insets",
+    "version": "1.1.0",
+    "generated_on": "2026-07-23",
+    "status": "authoring_source_kit",
+    "locale": "language-neutral"
+  },
+  "artboard": {
+    "name": "PandlyReactiveFace",
+    "width": 1254,
+    "height": 1254,
+    "background": "transparent",
+    "coordinate_origin": "top_left",
+    "side_convention": {
+      "left": "character_anatomical_left_viewer_right",
+      "right": "character_anatomical_right_viewer_left"
+    }
+  },
+  "visual_invariant": {
+    "description": "Two empty ivory-white oval cavities are preserved inside the red facial patches. They are decorative insets, not eyeballs.",
+    "required_blank_ocular_insets": 2,
+    "forbidden_features": [
+      "pupil",
+      "iris",
+      "catchlight",
+      "black_eyeball",
+      "eyelid",
+      "eyelash",
+      "eyebrow",
+      "independent_gaze"
+    ],
+    "pointer_response": "whole_face_parallax_only"
+  },
+  "master": {
+    "file": "../01_master/pandly_face_master_blank_eyes_v1.1.0.png",
+    "purpose": "locked_visual_reference_only",
+    "include_in_runtime_export": false
+  },
+  "registration": {
+    "mode": "source_bbox_to_target_bbox",
+    "rule": "Scale each visible source bounding box into target_bbox, then position it in artboard coordinates. Preserve target aspect unless fit_mode is stretch.",
+    "pixel_locked": false,
+    "reason": "The isolated authoring layers preserve style but require deterministic normalization before rigging."
+  },
+  "layers": [
+    {
+      "id": "ear_left",
+      "file": "../02_layers/02_ear_left.png",
+      "side": "character_left_viewer_right",
+      "z": 0,
+      "source_bbox": { "x": 780, "y": 119, "w": 314, "h": 408 },
+      "target_bbox": { "x": 823, "y": 120, "w": 270, "h": 335 },
+      "pivot": { "x": 884, "y": 414 },
+      "fit_mode": "contain",
+      "rig": "transform_with_soft_lag"
+    },
+    {
+      "id": "ear_right",
+      "file": "../02_layers/03_ear_right.png",
+      "side": "character_right_viewer_left",
+      "z": 1,
+      "source_bbox": { "x": 159, "y": 120, "w": 351, "h": 515 },
+      "target_bbox": { "x": 160, "y": 120, "w": 270, "h": 335 },
+      "pivot": { "x": 370, "y": 414 },
+      "fit_mode": "contain",
+      "rig": "transform_with_soft_lag"
+    },
+    {
+      "id": "head_underlay",
+      "file": "../02_layers/01_head_underlay.png",
+      "side": "center",
+      "z": 10,
+      "source_bbox": { "x": 93, "y": 209, "w": 1065, "h": 922 },
+      "target_bbox": { "x": 93, "y": 209, "w": 1065, "h": 922 },
+      "pivot": { "x": 626, "y": 670 },
+      "fit_mode": "contain",
+      "rig": "low_density_mesh",
+      "note": "Includes head volume, cheek tufts, red face patches and the blank muzzle underlay."
+    },
+    {
+      "id": "ocular_inset_left_blank",
+      "file": "../02_layers/04_ocular_inset_left_blank.png",
+      "side": "character_left_viewer_right",
+      "z": 20,
+      "source_bbox": { "x": 658, "y": 428, "w": 267, "h": 359 },
+      "target_bbox": { "x": 727, "y": 534, "w": 129, "h": 165 },
+      "pivot": { "x": 791.5, "y": 616.5 },
+      "fit_mode": "stretch",
+      "rig": "locked_to_face_plane",
+      "content_rule": "must_remain_empty"
+    },
+    {
+      "id": "ocular_inset_right_blank",
+      "file": "../02_layers/05_ocular_inset_right_blank.png",
+      "side": "character_right_viewer_left",
+      "z": 21,
+      "source_bbox": { "x": 385, "y": 356, "w": 354, "h": 514 },
+      "target_bbox": { "x": 398, "y": 534, "w": 127, "h": 165 },
+      "pivot": { "x": 461.5, "y": 616.5 },
+      "fit_mode": "stretch",
+      "rig": "locked_to_face_plane",
+      "content_rule": "must_remain_empty"
+    },
+    {
+      "id": "muzzle_optional",
+      "file": "../02_layers/06_muzzle.png",
+      "side": "center",
+      "z": 30,
+      "source_bbox": { "x": 94, "y": 384, "w": 1060, "h": 731 },
+      "target_bbox": { "x": 405, "y": 733, "w": 440, "h": 340 },
+      "pivot": { "x": 625, "y": 903 },
+      "fit_mode": "stretch",
+      "rig": "low_density_mesh",
+      "enabled_by_default": false,
+      "note": "Use only when replacing the muzzle already present in head_underlay; never display both."
+    },
+    {
+      "id": "nose",
+      "file": "../02_layers/07_nose.png",
+      "side": "center",
+      "z": 40,
+      "source_bbox": { "x": 433, "y": 446, "w": 388, "h": 278 },
+      "target_bbox": { "x": 553, "y": 736, "w": 144, "h": 105 },
+      "pivot": { "x": 625, "y": 788.5 },
+      "fit_mode": "stretch",
+      "rig": "small_mesh_press"
+    },
+    {
+      "id": "mouth_neutral",
+      "file": "../02_layers/08_mouth_neutral.png",
+      "side": "center",
+      "z": 50,
+      "source_bbox": { "x": 406, "y": 526, "w": 431, "h": 186 },
+      "target_bbox": { "x": 529, "y": 814, "w": 193, "h": 100 },
+      "pivot": { "x": 625.5, "y": 840 },
+      "fit_mode": "stretch",
+      "rig": "mesh_or_path_morph",
+      "visibility_group": "mouth_variant"
+    },
+    {
+      "id": "mouth_surprised",
+      "file": "../02_layers/09_mouth_surprised.png",
+      "side": "center",
+      "z": 51,
+      "source_bbox": { "x": 571, "y": 511, "w": 112, "h": 241 },
+      "target_bbox": { "x": 598, "y": 808, "w": 55, "h": 106 },
+      "pivot": { "x": 625.5, "y": 861 },
+      "fit_mode": "stretch",
+      "rig": "visibility_swap",
+      "visibility_group": "mouth_variant",
+      "enabled_by_default": false
+    }
+  ],
+  "rive_contract": {
+    "default_state_machine": "PandlyFaceSM",
+    "view_model": "PandlyFaceVM",
+    "properties": [
+      { "name": "lookX", "type": "number", "min": -1, "max": 1, "default": 0, "drives": "whole_face_parallax_x" },
+      { "name": "lookY", "type": "number", "min": -1, "max": 1, "default": 0, "drives": "whole_face_parallax_y" },
+      { "name": "pressX", "type": "number", "min": -1, "max": 1, "default": 0 },
+      { "name": "pressY", "type": "number", "min": -1, "max": 1, "default": 0 },
+      { "name": "pressAmount", "type": "number", "min": 0, "max": 1, "default": 0 },
+      { "name": "isTouching", "type": "boolean", "default": false },
+      { "name": "reactionIndex", "type": "number", "min": 0, "max": 4, "default": 0 },
+      { "name": "reduceMotion", "type": "boolean", "default": false },
+      { "name": "idleEnabled", "type": "boolean", "default": true }
+    ],
+    "reaction_index": {
+      "0": "neutral",
+      "1": "happy_mouth_cheeks_ears_only",
+      "2": "surprised_mouth_ears_only",
+      "3": "cheek_press",
+      "4": "nose_press"
+    }
+  },
+  "runtime_policy": {
+    "camera_required": false,
+    "biometric_tracking": false,
+    "independent_gaze": false,
+    "raw_pointer_telemetry": false,
+    "preferred_control": "flutter_pointer_to_rive_data_binding",
+    "fallback": "static_master_png",
+    "ship_full_canvas_authoring_bitmaps": false
+  }
+}
+

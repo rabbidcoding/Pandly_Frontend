@@ -1,0 +1,5 @@
+campaign_id: campaign_f20_t007_alpha
+primary_optimizer: ADAMW
+precision: BF16
+clipping: NORM_CLIP
+fp32_accumulators: true

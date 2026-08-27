@@ -1,0 +1,21 @@
+{
+  "@@locale": "fr",
+  "appName": "Pandly",
+  "appTagline": "Expérience Sociale & Jeu de Rôle",
+  "navHome": "Accueil",
+  "navExplore": "Explorer",
+  "navCreate": "Créer",
+  "navChat": "Chat",
+  "navProfile": "Profil",
+  "composerPlaceholder": "Rédigez votre message ou jeu de rôle…",
+  "sendAction": "Envoyer",
+  "utilityDeckTitle": "Panneau d''outils",
+  "toolDice": "Lancer le dé",
+  "toolVoice": "Note vocale",
+  "toolMusic": "Ambiance sonore",
+  "toolSticker": "Réaction Panda Rouge",
+  "welcomeGreeting": "Bon retour, {username}",
+  "activeSessions": "{count, plural, =0{Aucune session active} =1{1 session de jeu de rôle active} other{{count} sessions de jeu de rôle actives}}",
+  "worldHeading": "Explorer les mondes",
+  "switchLanguage": "Langue"
+}
