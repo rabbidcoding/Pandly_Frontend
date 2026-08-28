@@ -62,3 +62,11 @@ omega0_evidence/
 *.db
 *.db-shm
 *.db-wal
+
+# Local README asset staging; curated copies live under .github/assets/readme/
+README ASSETS/
+FEED_PANDLY.jpg
+Liquid Glass Example.jpg
+REACTIONS PICKER.jpg
+SALAS_AND_COMUNITY_CIRCLES.jpg
+liquid-glass.webp.jpg
