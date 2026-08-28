@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">Pandly current application architecture</title>
+  <desc id="desc">Feature screens compose the design system, local state and static fixtures. A backend boundary is planned but not implemented.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#ff6a4d"/>
+    </marker>
+  </defs>
+  <rect width="1400" height="760" rx="32" fill="#0b0c0f"/>
+  <text x="64" y="76" fill="#f5f7fa" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">Pandly / current runtime shape</text>
+  <text x="64" y="112" fill="#a9b0bc" font-family="Inter, Arial, sans-serif" font-size="18">A feature-oriented Flutter prototype with explicit seams for future data services.</text>
+
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="64" y="172" width="1272" height="118" rx="24" fill="#17191d" stroke="#313743"/>
+    <text x="96" y="210" fill="#ff6a4d" font-size="15" font-weight="700" letter-spacing="2">FEATURE UI</text>
+    <text x="96" y="254" fill="#f5f7fa" font-size="22" font-weight="700">HomeScreen · Explore · Chat · Profile · AdaptiveDock</text>
+    <text x="96" y="280" fill="#a9b0bc" font-size="16">IndexedStack navigation, overlays, post cards and local interaction state.</text>
+
+    <rect x="64" y="354" width="596" height="146" rx="24" fill="#252a32" stroke="#313743"/>
+    <text x="96" y="394" fill="#ff6a4d" font-size="15" font-weight="700" letter-spacing="2">DESIGN SYSTEM</text>
+    <text x="96" y="438" fill="#f5f7fa" font-size="21" font-weight="700">Liquid Glass · Squircle · Sticker Type</text>
+    <text x="96" y="468" fill="#a9b0bc" font-size="16">Rolu glass tokens, custom cubic geometry and shader-backed materials.</text>
+
+    <rect x="740" y="354" width="596" height="146" rx="24" fill="#252a32" stroke="#313743"/>
+    <text x="772" y="394" fill="#ff6a4d" font-size="15" font-weight="700" letter-spacing="2">STATE + INPUT</text>
+    <text x="772" y="438" fill="#f5f7fa" font-size="21" font-weight="700">StatefulWidget · ChangeNotifier · Riverpod</text>
+    <text x="772" y="468" fill="#a9b0bc" font-size="16">Riverpod is used selectively; most feature state remains local to widgets/controllers.</text>
+
+    <rect x="64" y="564" width="596" height="116" rx="24" fill="#17191d" stroke="#313743"/>
+    <text x="96" y="604" fill="#ff6a4d" font-size="15" font-weight="700" letter-spacing="2">LOCAL SOURCE</text>
+    <text x="96" y="646" fill="#f5f7fa" font-size="21" font-weight="700">PostData · EmojiCatalog · demo fixtures</text>
+    <text x="96" y="672" fill="#a9b0bc" font-size="16">523 bundled JSON reactions and static content used for the current preview.</text>
+
+    <rect x="740" y="564" width="596" height="116" rx="24" fill="#17191d" stroke="#e6533c" stroke-dasharray="8 8"/>
+    <text x="772" y="604" fill="#e6533c" font-size="15" font-weight="700" letter-spacing="2">FUTURE SEAM</text>
+    <text x="772" y="646" fill="#f5f7fa" font-size="21" font-weight="700">Backend / persistence / auth</text>
+    <text x="772" y="672" fill="#a9b0bc" font-size="16">Declared in TODO contracts; not implemented in this repository.</text>
+  </g>
+
+  <path d="M700 290 L700 330" stroke="#ff6a4d" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M360 500 L360 540" stroke="#ff6a4d" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M1040 500 L1040 540" stroke="#ff6a4d" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>

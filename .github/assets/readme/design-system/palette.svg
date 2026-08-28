@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="title desc">
+  <title id="title">Pandly implementation palette</title>
+  <desc id="desc">Dark surfaces and red-panda accent colors extracted from the Pandly theme tokens.</desc>
+  <rect width="1400" height="520" rx="32" fill="#0b0c0f"/>
+  <text x="64" y="76" fill="#f5f7fa" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">Pandly / visual tokens</text>
+  <text x="64" y="112" fill="#a9b0bc" font-family="Inter, Arial, sans-serif" font-size="18">The current implementation balances OLED depth, graphite surfaces and red-panda warmth.</text>
+
+  <g transform="translate(64 164)">
+    <rect width="300" height="270" rx="24" fill="#000000" stroke="#313743"/>
+    <circle cx="42" cy="48" r="18" fill="#000000" stroke="#f5f7fa" stroke-opacity=".35"/>
+    <text x="76" y="56" fill="#f5f7fa" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">OLED base</text>
+    <text x="32" y="116" fill="#a9b0bc" font-family="monospace" font-size="19">#000000</text>
+    <text x="32" y="158" fill="#7d8592" font-family="Inter, Arial, sans-serif" font-size="16">background.primary</text>
+    <rect x="32" y="190" width="236" height="42" rx="21" fill="#2e2e30"/>
+    <text x="150" y="217" text-anchor="middle" fill="#f5f7fa" font-family="Inter, Arial, sans-serif" font-size="15">graphite surface</text>
+  </g>
+
+  <g transform="translate(382 164)">
+    <rect width="300" height="270" rx="24" fill="#17191d" stroke="#313743"/>
+    <circle cx="42" cy="48" r="18" fill="#252a32" stroke="#f5f7fa" stroke-opacity=".35"/>
+    <text x="76" y="56" fill="#f5f7fa" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">Glass field</text>
+    <text x="32" y="116" fill="#a9b0bc" font-family="monospace" font-size="19">#252A32</text>
+    <text x="32" y="158" fill="#7d8592" font-family="Inter, Arial, sans-serif" font-size="16">surface + lens context</text>
+    <rect x="32" y="190" width="236" height="42" rx="21" fill="#313743" fill-opacity=".86" stroke="#f5f7fa" stroke-opacity=".2"/>
+    <text x="150" y="217" text-anchor="middle" fill="#f5f7fa" font-family="Inter, Arial, sans-serif" font-size="15">translucent layers</text>
+  </g>
+
+  <g transform="translate(700 164)">
+    <rect width="300" height="270" rx="24" fill="#17191d" stroke="#313743"/>
+    <circle cx="42" cy="48" r="18" fill="#e6533c"/>
+    <text x="76" y="56" fill="#f5f7fa" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">Ember</text>
+    <text x="32" y="116" fill="#a9b0bc" font-family="monospace" font-size="19">#E6533C</text>
+    <text x="32" y="158" fill="#7d8592" font-family="Inter, Arial, sans-serif" font-size="16">brand warmth</text>
+    <rect x="32" y="190" width="236" height="42" rx="21" fill="#e6533c"/>
+    <text x="150" y="217" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">red-panda accent</text>
+  </g>
+
+  <g transform="translate(1018 164)">
+    <rect width="300" height="270" rx="24" fill="#17191d" stroke="#313743"/>
+    <circle cx="42" cy="48" r="18" fill="#ff6a4d"/>
+    <text x="76" y="56" fill="#f5f7fa" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">Glow</text>
+    <text x="32" y="116" fill="#a9b0bc" font-family="monospace" font-size="19">#FF6A4D</text>
+    <text x="32" y="158" fill="#7d8592" font-family="Inter, Arial, sans-serif" font-size="16">highlight + feedback</text>
+    <rect x="32" y="190" width="236" height="42" rx="21" fill="#ff6a4d"/>
+    <text x="150" y="217" text-anchor="middle" fill="#0b0c0f" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">interaction light</text>
+  </g>
+</svg>
